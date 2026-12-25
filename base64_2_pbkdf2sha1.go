@@ -48,7 +48,7 @@ func main() {
 	}
 	// run sanity checks on input (-i)
 	if len(*inputFilePath) < 1 {
-		fmt.Println("--> missing '-i input file' <--\n")
+		fmt.Print("--> missing '-i input file' <--\n\n")
 		helpFunc()
 		os.Exit(0)
 	}
